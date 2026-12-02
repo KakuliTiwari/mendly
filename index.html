@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="Find independent repair professionals near you. Mendly makes it easier to explore local home repair services and connect with the right technician." />
+    <meta property="og:title" content="Mendly — reliable repairs, right around the corner" />
+    <meta property="og:description" content="A simpler way to find local repair professionals for the things that make a house a home." />
+    <meta property="og:type" content="website" />
+    <title>Mendly — Reliable repairs, right around the corner</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="i-house" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4.5 13h6l-.5 9 9.5-12h-6z"/></symbol>
+      <symbol id="i-faucet" viewBox="0 0 24 24"><path d="M4 10h16M7 10V6h10v4M9 6V4h6v2M12 10v4"/><path d="M12 14c-1.4 1.5-2 2.5-2 3.5a2 2 0 0 0 4 0c0-1-.6-2-2-3.5Z"/></symbol>
+      <symbol id="i-hammer" viewBox="0 0 24 24"><path d="m14 7 3-3 4 4-3 3M14 7l-3 3m3-3 3 3M4 20 13 11M3 8l4-4 5 5-4 4z"/></symbol>
+      <symbol id="i-appliance" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M5 7h14"/><circle cx="12" cy="14" r="4"/><path d="M8 4.8h.01M11 4.8h.01"/></symbol>
+      <symbol id="i-brush" viewBox="0 0 24 24"><path d="M14 4 19 9M12.5 5.5l6 6M4 20c2.2 0 3-1.2 3-3s1-3 3-3h2a2 2 0 0 0 2-2l-4-4a2 2 0 0 0-2 2v2c0 2-1 3-3 3s-3 1-3 3v.5c0 .8.5 1.5 2 1.5Z"/><path d="m13 3 2-2 7 7-2 2"/></symbol>
+      <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14 6.5a5 5 0 0 0-6.5 6.5L3 17.5 6.5 21l4.5-4.5a5 5 0 0 0 6.5-6.5l-3 3-3-3z"/><path d="m14 6.5 3-3a5 5 0 0 1 4.5 6.5l-3 3"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 3h3l2 5-2 1.5a15 15 0 0 0 4.5 4.5L16 12l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 4 6a3 3 0 0 1 3-3Z"/></symbol>
+    </svg>
+
+    <div class="page-frame">
+      <header class="site-header">
+        <a class="brand" href="#home" aria-label="Mendly home">
+          <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-house"/></svg><i></i></span>
+          <span class="brand-word">mendly<span class="brand-period">.</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+          <svg class="icon"><use href="#i-menu"/></svg>
+        </button>
+
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+          <a href="#services">Services</a>
+          <a href="#process">How it works</a>
+          <a href="#technicians">For technicians</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <div class="mobile-account-links">
+            <button type="button" class="text-button" data-open-account="login">Log in</button>
+            <button type="button" class="text-button" data-open-account="signup">Sign up</button>
+          </div>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="text-button desktop-account" data-open-account="login" id="account-trigger">Log in</button>
+          <button type="button" class="button button-small button-outline desktop-signup" data-open-account="signup">Sign up</button>
+          <button type="button" class="button button-small button-primary" data-open="booking">Book a service</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" id="home" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEIGHBOURHOOD, IN GOOD HANDS</p>
+            <h1 id="hero-title">Reliable repairs.<br /><span>Right around</span><br />the corner.</h1>
+            <p class="hero-description">Find independent local professionals for the everyday fixes that make a house feel like home.</p>
+            <div class="hero-actions">
+              <button type="button" class="button button-primary" data-open="booking">Find a technician <svg class="icon"><use href="#i-arrow"/></svg></button>
+              <a class="button button-secondary" href="#technicians">Become a partner</a>
+            </div>
+            <div class="hero-note">
+              <span class="note-icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+              <span>One easy place to start, wherever home is.</span>
+            </div>
+          </div>
+
+          <div class="hero-art" role="img" aria-label="Illustration of a home, repair tools, and a nearby local technician">
+            <div class="art-topline">
+              <span><i class="live-dot"></i> HOME REPAIR, MADE LOCAL</span>
+              <span class="art-menu-dots" aria-hidden="true">•••</span>
+            </div>
+            <svg class="home-illustration" viewBox="0 0 620 410" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <ellipse cx="310" cy="340" rx="213" ry="33" fill="#e4e4e2"/>
+              <path d="M117 155 303 47l194 110v171H117z" fill="#f0f0ee"/>
+              <path d="M157 160 304 76l151 86v157H157z" fill="#ffffff"/>
+              <path d="m133 156 170-99 176 101-24 17-152-87-148 85z" fill="#68696a"/>
+              <path d="M255 317v-92a49 49 0 0 1 98 0v92z" fill="#d9d9e7"/>
+              <path d="M304 182v-46" stroke="#656668" stroke-width="6" stroke-linecap="round"/>
+              <path d="M278 136h52" stroke="#656668" stroke-width="6" stroke-linecap="round"/>
+              <rect x="176" y="183" width="59" height="54" rx="9" fill="#f5e0d5"/>
+              <path d="M205.5 183v54m-29.5-27h59" stroke="#d69b80" stroke-width="4"/>
+              <rect x="376" y="184" width="58" height="54" rx="9" fill="#e8e1d5"/>
+              <path d="M405 184v54m-29-27h58" stroke="#cab89d" stroke-width="4"/>
+              <path d="M90 311c20-20 41-20 62 0m310-5c17-22 41-25 64-4" fill="none" stroke="#a8b7a5" stroke-width="5" stroke-linecap="round"/>
+              <path d="m94 309 4-19m15 23-1-23m353 18 3-21m16 21-4-24" stroke="#a8b7a5" stroke-width="4" stroke-linecap="round"/>
+              <g transform="translate(389 69) rotate(14)">
+                <rect x="0" y="0" width="107" height="132" rx="22" fill="#414244"/>
+                <rect x="13" y="13" width="81" height="104" rx="16" fill="#555658"/>
+                <path d="M46 34 32 64h17l-7 30 29-41H53l9-19z" fill="#f2c65d"/>
+                <rect x="34" y="124" width="39" height="8" rx="4" fill="#37383a"/>
+              </g>
+              <g transform="translate(101 75) rotate(-12)">
+                <rect width="101" height="86" rx="16" fill="#fff" stroke="#e8e7e4" stroke-width="2"/>
+                <circle cx="29" cy="29" r="12" fill="#fff0e8"/>
+                <path d="M29 20v18m-9-9h18" stroke="#c45d35" stroke-width="3" stroke-linecap="round"/>
+                <path d="M52 26h31M52 39h22" stroke="#b6b5b2" stroke-width="4" stroke-linecap="round"/>
+                <rect x="16" y="58" width="68" height="12" rx="6" fill="#f1f1f4"/>
+              </g>
+              <g transform="translate(469 257)">
+                <circle cx="36" cy="34" r="31" fill="#f0c3ae"/>
+                <path d="M6 33c-1-22 14-34 32-33 19 1 31 14 28 34-10-5-17-14-20-22-7 12-20 19-40 21Z" fill="#413337"/>
+                <path d="M0 89c2-24 17-37 37-37 21 0 34 15 37 37" fill="#8c817b"/>
+                <path d="m23 54 13 13 14-13" fill="#f7eee4"/>
+              </g>
+              <circle cx="530" cy="110" r="26" fill="#df6d3d"/>
+              <path d="M530 92c-10 0-17 8-17 17 0 13 17 28 17 28s17-15 17-28c0-9-7-17-17-17Z" fill="#fff"/>
+              <circle cx="530" cy="109" r="5" fill="#df6d3d"/>
+            </svg>
+            <div class="nearby-card">
+              <span class="nearby-icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+              <span class="nearby-copy"><strong>Good help starts nearby</strong><small>Explore professionals in your area</small></span>
+              <svg class="icon nearby-arrow"><use href="#i-arrow"/></svg>
+            </div>
+            <div class="art-caption"><span>01</span><span>THE LOCAL WAY TO GET IT FIXED</span></div>
+          </div>
+        </section>
+
+        <nav class="section-nav" aria-label="On this page">
+          <a class="is-current" href="#services">Explore services</a>
+          <a href="#process">How it works</a>
+          <a href="#why-mendly">Why Mendly</a>
+          <a href="#technicians">For professionals</a>
+          <a href="#about">Our story</a>
+          <a href="#contact">Say hello <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </nav>
+
+        <section class="services-section section-wrap" id="services" aria-labelledby="services-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow eyebrow-blue">A GOOD PLACE TO START</p>
+              <h2 id="services-title">What needs fixing?</h2>
+              <p class="section-intro">A little help for all the corners of home.</p>
+            </div>
+            <button type="button" class="plain-link" data-open="booking">Browse all services <svg class="icon"><use href="#i-arrow"/></svg></button>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <div class="service-art art-electric"><span class="art-index">01</span><svg class="service-icon"><use href="#i-bolt"/></svg><span class="art-spark spark-one"></span><span class="art-spark spark-two"></span></div>
+              <div class="service-card-body"><div><h3>Electrical repairs</h3><p>Switches, lights, and more.</p></div><button class="round-arrow" type="button" data-service="Electrical Repairs" aria-label="Explore electrical repairs"><svg class="icon"><use href="#i-arrow"/></svg></button></div>
+            </article>
+            <article class="service-card">
+              <div class="service-art art-plumbing"><span class="art-index">02</span><svg class="service-icon"><use href="#i-faucet"/></svg><span class="art-circle"></span><span class="art-line"></span></div>
+              <div class="service-card-body"><div><h3>Plumbing</h3><p>Leaks, taps, and fittings.</p></div><button class="round-arrow" type="button" data-service="Plumbing" aria-label="Explore plumbing"><svg class="icon"><use href="#i-arrow"/></svg></button></div>
+            </article>
+            <article class="service-card">
+              <div class="service-art art-carpentry"><span class="art-index">03</span><svg class="service-icon"><use href="#i-hammer"/></svg><span class="wood-block wood-one"></span><span class="wood-block wood-two"></span></div>
+              <div class="service-card-body"><div><h3>Carpentry</h3><p>Furniture and fixtures.</p></div><button class="round-arrow" type="button" data-service="Carpentry" aria-label="Explore carpentry"><svg class="icon"><use href="#i-arrow"/></svg></button></div>
+            </article>
+            <article class="service-card">
+              <div class="service-art art-appliance"><span class="art-index">04</span><svg class="service-icon"><use href="#i-appliance"/></svg><span class="machine-detail"></span></div>
+              <div class="service-card-body"><div><h3>Appliance repairs</h3><p>Keep the everyday running.</p></div><button class="round-arrow" type="button" data-service="Appliance Repairs" aria-label="Explore appliance repairs"><svg class="icon"><use href="#i-arrow"/></svg></button></div>
+            </article>
+            <article class="service-card">
+              <div class="service-art art-paint"><span class="art-index">05</span><svg class="service-icon"><use href="#i-brush"/></svg><span class="paint-swatch swatch-one"></span><span class="paint-swatch swatch-two"></span></div>
+              <div class="service-card-body"><div><h3>Painting &amp; upkeep</h3><p>Freshen up your space.</p></div><button class="round-arrow" type="button" data-service="Painting and Maintenance" aria-label="Explore painting and maintenance"><svg class="icon"><use href="#i-arrow"/></svg></button></div>
+            </article>
+            <article class="service-card">
+              <div class="service-art art-general"><span class="art-index">06</span><svg class="service-icon"><use href="#i-tools"/></svg><span class="tool-orbit orbit-one"></span><span class="tool-orbit orbit-two"></span></div>
+              <div class="service-card-body"><div><h3>General home repairs</h3><p>For the list that keeps growing.</p></div><button class="round-arrow" type="button" data-service="General Home Repairs" aria-label="Explore general home repairs"><svg class="icon"><use href="#i-arrow"/></svg></button></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="process-section section-wrap" id="process" aria-labelledby="process-title">
+          <div class="section-heading process-heading">
+            <div>
+              <p class="eyebrow eyebrow-blue">A FEW SIMPLE STEPS</p>
+              <h2 id="process-title">From “where do I start?”<br />to “all sorted.”</h2>
+            </div>
+            <p class="section-intro process-side-note">Clear steps help you move from a small problem to a useful local connection.</p>
+          </div>
+          <ol class="process-list">
+            <li class="process-step">
+              <span class="step-number">01</span><span class="step-symbol"><svg class="icon"><use href="#i-tools"/></svg></span>
+              <h3>Choose a service</h3><p>Pick the kind of repair or upkeep you need.</p>
+            </li>
+            <li class="process-step">
+              <span class="step-number">02</span><span class="step-symbol"><svg class="icon"><use href="#i-pin"/></svg></span>
+              <h3>Share the details</h3><p>Tell us what’s happening and where you’re based.</p>
+            </li>
+            <li class="process-step">
+              <span class="step-number">03</span><span class="step-symbol"><svg class="icon"><use href="#i-house"/></svg></span>
+              <h3>Find a local pro</h3><p>Explore a suitable independent technician near you.</p>
+            </li>
+            <li class="process-step">
+              <span class="step-number">04</span><span class="step-symbol"><svg class="icon"><use href="#i-check"/></svg></span>
+              <h3>Get it taken care of</h3><p>Connect directly and arrange the next step together.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="why-section section-wrap" id="why-mendly" aria-labelledby="why-title">
+          <div class="why-feature">
+            <p class="eyebrow eyebrow-light">A MORE HUMAN WAY TO GET IT FIXED</p>
+            <h2 id="why-title">Less searching.<br />More getting on<br />with your day.</h2>
+            <p>Home repairs can feel like a lot to organise. Mendly brings local options and clear next steps together in one place.</p>
+            <a href="#process" class="button button-light">See how it works <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <span class="why-decoration" aria-hidden="true"><svg class="icon"><use href="#i-tools"/></svg></span>
+          </div>
+          <div class="benefit-grid">
+            <article class="benefit-card benefit-local">
+              <span class="benefit-number">01 / NEARBY</span><span class="benefit-icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+              <h3>Start close to home</h3><p>Discover independent professionals who serve your neighbourhood.</p>
+            </article>
+            <article class="benefit-card benefit-enquiry">
+              <span class="benefit-number">02 / SIMPLE</span><span class="benefit-icon"><svg class="icon"><use href="#i-check"/></svg></span>
+              <h3>Make an easy enquiry</h3><p>Share the basics once and make your next step clearer.</p>
+            </article>
+            <article class="benefit-card benefit-categories">
+              <span class="benefit-number">03 / USEFUL</span><span class="benefit-icon"><svg class="icon"><use href="#i-house"/></svg></span>
+              <h3>Many repairs, one start</h3><p>Explore a range of everyday household service categories.</p>
+            </article>
+            <article class="benefit-card benefit-direct">
+              <span class="benefit-number">04 / INDEPENDENT</span><span class="benefit-icon"><svg class="icon"><use href="#i-arrow"/></svg></span>
+              <h3>Connect directly</h3><p>Customers and technicians can discuss details and arrange work together.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="technician-section section-wrap" id="technicians" aria-labelledby="technician-title">
+          <div class="technician-copy">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-dot eyebrow-dot-yellow"></span> FOR INDEPENDENT TECHNICIANS</p>
+            <h2 id="technician-title">Grow your business.<br /><span>Reach more</span><br />customers.</h2>
+            <p>Put your services in front of nearby households looking for help. Create a clear profile and start building local connections at your own pace.</p>
+            <div class="technician-points">
+              <span><svg class="icon"><use href="#i-check"/></svg> Share the work you do</span>
+              <span><svg class="icon"><use href="#i-check"/></svg> Be discoverable locally</span>
+              <span><svg class="icon"><use href="#i-check"/></svg> Keep conversations direct</span>
+            </div>
+          </div>
+          <div class="join-card">
+            <div class="join-card-top"><span class="join-step">A GOOD FIRST STEP</span><span class="join-card-mark"><svg class="icon"><use href="#i-tools"/></svg></span></div>
+            <h3>Let’s get to know your work.</h3>
+            <p>Share a few details to start a technician profile.</p>
+            <form class="local-form" id="technician-form" novalidate>
+              <div class="form-row">
+                <label class="field"><span>Your name</span><input name="name" autocomplete="name" required placeholder="e.g. Asha Kumar" aria-describedby="technician-name-error" /><small id="technician-name-error" class="field-error" data-error-for="name"></small></label>
+                <label class="field"><span>Trade</span><select name="trade" required aria-describedby="technician-trade-error"><option value="">Choose one</option><option>Electrician</option><option>Plumber</option><option>Carpenter</option><option>Appliance technician</option><option>Painter</option><option>Other home repair</option></select><small id="technician-trade-error" class="field-error" data-error-for="trade"></small></label>
+              </div>
+              <div class="form-row">
+                <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required placeholder="you@example.com" aria-describedby="technician-email-error" /><small id="technician-email-error" class="field-error" data-error-for="email"></small></label>
+                <label class="field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" required pattern="[0-9+() .-]{7,}" placeholder="+91 00000 00000" aria-describedby="technician-phone-error" /><small id="technician-phone-error" class="field-error" data-error-for="phone"></small></label>
+              </div>
+              <label class="field"><span>Service area</span><input name="area" autocomplete="address-level2" required placeholder="City or neighbourhood" aria-describedby="technician-area-error" /><small id="technician-area-error" class="field-error" data-error-for="area"></small></label>
+              <button class="button button-primary join-submit" type="submit">Join as a technician <svg class="icon"><use href="#i-arrow"/></svg></button>
+              <p class="form-feedback" data-form-feedback role="status" aria-live="polite"></p>
+              <p class="form-disclaimer">Profile details are saved to the local owner inbox. Owner email alerts start when Gmail settings are added.</p>
+            </form>
+          </div>
+          <span class="technician-orbit" aria-hidden="true"></span>
+        </section>
+
+        <section class="about-section section-wrap" id="about" aria-labelledby="about-title">
+          <div class="about-label">
+            <p class="eyebrow eyebrow-blue">WHY WE’RE HERE</p>
+            <span class="about-stamp"><svg class="icon"><use href="#i-house"/></svg><span>MADE FOR<br />THE NEIGHBOURHOOD</span></span>
+          </div>
+          <div class="about-copy">
+            <h2 id="about-title">Good work lives<br />closer than you think.</h2>
+            <p>Mendly exists to make local repair services easier to find and easier to organise. We’re building a simple starting point for households who need a hand, and an accessible way for independent technicians to reach more people nearby.</p>
+            <p>Our approach is practical: help people find one another, make the service enquiry clear, and leave room for customers and professionals to decide what works for them.</p>
+          </div>
+        </section>
+
+        <section class="contact-section section-wrap" id="contact" aria-labelledby="contact-title">
+          <div class="contact-copy">
+            <p class="eyebrow eyebrow-blue">WE’RE ALL EARS</p>
+            <h2 id="contact-title">Tell us what<br />you need.</h2>
+            <p>Have a service question, an idea, or want to know more about Mendly? Send a note and we’ll make sure it finds the right place.</p>
+            <div class="contact-detail">
+              <span class="contact-icon"><svg class="icon"><use href="#i-mail"/></svg></span>
+              <span><small>DROP US A LINE</small><strong>hello@mendly.example</strong></span>
+            </div>
+            <p class="contact-placeholder">Sample contact detail — replace before launch.</p>
+          </div>
+          <div class="contact-form-card">
+            <h3>Send an enquiry</h3>
+            <p class="form-lead">A few details will help us understand how to help.</p>
+            <form class="local-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <label class="field"><span>Name</span><input name="name" autocomplete="name" required placeholder="Your name" aria-describedby="contact-name-error" /><small id="contact-name-error" class="field-error" data-error-for="name"></small></label>
+                <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required placeholder="you@example.com" aria-describedby="contact-email-error" /><small id="contact-email-error" class="field-error" data-error-for="email"></small></label>
+              </div>
+              <div class="form-row">
+                <label class="field"><span>Phone number</span><input type="tel" name="phone" autocomplete="tel" required pattern="[0-9+() .-]{7,}" placeholder="+91 00000 00000" aria-describedby="contact-phone-error" /><small id="contact-phone-error" class="field-error" data-error-for="phone"></small></label>
+                <label class="field"><span>Service enquiry</span><select name="service" required aria-describedby="contact-service-error"><option value="">Choose a service</option><option>Electrical repairs</option><option>Plumbing</option><option>Carpentry</option><option>Appliance repairs</option><option>Painting and maintenance</option><option>General home repairs</option><option>Something else</option></select><small id="contact-service-error" class="field-error" data-error-for="service"></small></label>
+              </div>
+              <label class="field"><span>Message</span><textarea name="message" rows="4" required minlength="10" placeholder="A little about what you need…" aria-describedby="contact-message-error"></textarea><small id="contact-message-error" class="field-error" data-error-for="message"></small></label>
+              <button class="button button-primary" type="submit">Send enquiry <svg class="icon"><use href="#i-arrow"/></svg></button>
+              <p class="form-feedback" data-form-feedback role="status" aria-live="polite"></p>
+              <p class="form-disclaimer">Enquiries are saved to the local owner inbox. Owner email alerts start when Gmail settings are added.</p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-main">
+          <div class="footer-brand-col">
+            <a class="brand brand-footer" href="#home" aria-label="Mendly home">
+              <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-house"/></svg><i></i></span>
+              <span class="brand-word">mendly<span class="brand-period">.</span></span>
+            </a>
+            <p>Local help for the everyday fixes that keep home feeling like home.</p>
+            <span class="footer-social-note">Social profiles coming before launch</span>
+          </div>
+          <div class="footer-links-col"><h3>Explore</h3><a href="#services">Services</a><a href="#process">How it works</a><a href="#why-mendly">Why Mendly</a></div>
+          <div class="footer-links-col"><h3>For people</h3><a href="#technicians">Join as a technician</a><a href="#about">About us</a><a href="#contact">Contact</a></div>
+          <div class="footer-links-col"><h3>Service categories</h3><a href="#services">Electrical &amp; plumbing</a><a href="#services">Carpentry &amp; appliances</a><a href="#services">Painting &amp; home repairs</a></div>
+          <div class="footer-contact-col"><h3>Say hello</h3><a href="mailto:hello@mendly.example">hello@mendly.example</a><small>Sample address — replace before launch.</small><a class="footer-account" href="./owner.html">Owner inbox <svg class="icon"><use href="#i-arrow"/></svg></a><button type="button" class="footer-account" data-open-account="signup">Create an account <svg class="icon"><use href="#i-arrow"/></svg></button></div>
+        </div>
+        <div class="footer-bottom"><span>© <span id="current-year">2026</span> Mendly. A neighbourhood-first idea.</span><span>Local preview stores demo requests on this server. External notifications need setup.</span><a href="#home">Back to top ↑</a></div>
+      </footer>
+    </div>
+
+    <dialog class="modal" id="booking-dialog" aria-labelledby="booking-title">
+      <div class="modal-inner">
+        <button type="button" class="modal-close" aria-label="Close request form" data-close><svg class="icon"><use href="#i-close"/></svg></button>
+        <p class="eyebrow eyebrow-blue" id="booking-eyebrow">START A SERVICE ENQUIRY</p>
+        <h2 id="booking-title">What can we help with?</h2>
+        <p class="modal-intro" id="booking-intro">Share a few details, then choose from sample local technicians and an illustrative price.</p>
+        <section id="booking-details-stage" aria-label="Service request details">
+          <form class="local-form" id="booking-form" novalidate>
+            <div class="form-row">
+              <label class="field"><span>Your name</span><input name="name" autocomplete="name" required placeholder="Your name" aria-describedby="booking-name-error" /><small id="booking-name-error" class="field-error" data-error-for="name"></small></label>
+              <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required placeholder="you@example.com" aria-describedby="booking-email-error" /><small id="booking-email-error" class="field-error" data-error-for="email"></small></label>
+            </div>
+            <div class="form-row">
+              <label class="field"><span>Phone number</span><input type="tel" name="phone" autocomplete="tel" required pattern="[0-9+() .-]{7,}" placeholder="+91 00000 00000" aria-describedby="booking-phone-error" /><small id="booking-phone-error" class="field-error" data-error-for="phone"></small></label>
+              <label class="field"><span>Service</span><select name="service" required aria-describedby="booking-service-error"><option value="">Choose a service</option><option>Electrical Repairs</option><option>Plumbing</option><option>Carpentry</option><option>Appliance Repairs</option><option>Painting and Maintenance</option><option>General Home Repairs</option></select><small id="booking-service-error" class="field-error" data-error-for="service"></small></label>
+            </div>
+            <label class="field"><span>Area or postal code</span><input name="area" autocomplete="postal-code" required placeholder="Where do you need a hand?" aria-describedby="booking-area-error" /><small id="booking-area-error" class="field-error" data-error-for="area"></small></label>
+            <label class="field"><span>What needs fixing?</span><textarea name="message" rows="3" required minlength="10" placeholder="A short description is perfect." aria-describedby="booking-message-error"></textarea><small id="booking-message-error" class="field-error" data-error-for="message"></small></label>
+            <button class="button button-primary modal-submit" type="submit">Find a local technician <svg class="icon"><use href="#i-arrow"/></svg></button>
+            <p class="form-feedback" data-form-feedback role="status" aria-live="polite"></p>
+            <p class="form-disclaimer">This preview uses sample technicians and prices. Your request is saved after you confirm the booking.</p>
+          </form>
+        </section>
+        <section class="booking-search-stage" id="booking-search-stage" aria-labelledby="sample-map-heading" hidden>
+          <div class="map-summary"><span class="map-summary-pin"><svg class="icon"><use href="#i-pin"/></svg></span><span><strong id="sample-map-service">Service</strong><small id="sample-map-area">Area</small></span><span class="demo-chip">DEMO MAP</span></div>
+          <div class="sample-map" id="sample-map" role="group" aria-label="Sample technician pins for the selected area">
+            <span class="map-neighbourhood-label">YOUR AREA · SAMPLE VIEW</span>
+            <span class="map-street street-one"></span><span class="map-street street-two"></span><span class="map-street street-three"></span><span class="map-park"></span>
+            <div class="map-pins" id="sample-map-pins"></div>
+          </div>
+          <p class="map-note">Illustrative map only. These sample pins aren’t real people or live technician locations.</p>
+          <div class="selected-tech-card" id="selected-tech-card" hidden>
+            <span class="selected-tech-avatar" id="selected-tech-initials">S</span>
+            <span class="selected-tech-copy"><strong id="selected-tech-name">Sample technician</strong><small id="selected-tech-trade">Local professional · demo profile</small></span>
+            <span class="selected-tech-price"><strong id="selected-tech-price">₹499</strong><small>DEMO PRICE</small></span>
+          </div>
+          <p class="form-feedback map-feedback" id="booking-map-feedback" role="status" aria-live="polite"></p>
+          <div class="map-actions"><button type="button" class="button button-secondary" id="back-to-details">Back to details</button><button type="button" class="button button-primary" id="confirm-booking" disabled>Book now <svg class="icon"><use href="#i-arrow"/></svg></button></div>
+        </section>
+        <section class="booking-complete-stage" id="booking-complete-stage" aria-live="polite" hidden>
+          <div class="coin-animation is-spinning" id="coin-animation" aria-hidden="true"><span class="coin-face"><svg class="icon"><use href="#i-check"/></svg></span></div>
+          <p class="eyebrow eyebrow-blue" id="booking-complete-eyebrow">PLACING YOUR REQUEST</p>
+          <h3 id="booking-complete-title">A moment while we save it.</h3>
+          <p id="booking-result" class="booking-result">Your request is being added to the queue.</p>
+          <p id="booking-email-info" class="booking-email-info"></p>
+          <button type="button" class="button button-secondary" data-close>Done</button>
+        </section>
+      </div>
+    </dialog>
+
+    <dialog class="modal account-modal" id="account-dialog" aria-labelledby="account-title">
+      <div class="modal-inner">
+        <button type="button" class="modal-close" aria-label="Close account form" data-close><svg class="icon"><use href="#i-close"/></svg></button>
+        <p class="eyebrow eyebrow-blue">MENDLY ACCOUNTS</p>
+        <h2 id="account-title">A place for your next step.</h2>
+        <p class="modal-intro">Account access is a preview. Passwords are stored as hashes on this app server.</p>
+        <div class="account-tabs" role="tablist" aria-label="Account options">
+          <button id="login-tab" type="button" role="tab" aria-selected="true" aria-controls="login-panel" data-account-tab="login">Log in</button>
+          <button id="signup-tab" type="button" role="tab" aria-selected="false" aria-controls="signup-panel" data-account-tab="signup">Create account</button>
+        </div>
+        <div class="signed-in-state" id="signed-in-state" hidden>
+          <span class="signed-in-mark"><svg class="icon"><use href="#i-check"/></svg></span>
+          <h3>You’re signed in.</h3>
+          <p id="signed-in-copy"></p>
+          <a class="button button-secondary owner-access" id="owner-inbox-access" href="./owner.html" hidden>Open owner inbox <svg class="icon"><use href="#i-arrow"/></svg></a>
+          <button type="button" class="text-button sign-out-button" data-logout>Log out</button>
+        </div>
+        <section id="login-panel" role="tabpanel" aria-labelledby="login-tab" data-account-panel="login">
+          <form class="local-form account-form" id="login-form" novalidate>
+            <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required placeholder="you@example.com" aria-describedby="login-email-error" /><small id="login-email-error" class="field-error" data-error-for="email"></small></label>
+            <label class="field"><span>Password</span><input type="password" name="password" autocomplete="current-password" required minlength="8" placeholder="At least 8 characters" aria-describedby="login-password-error" /><small id="login-password-error" class="field-error" data-error-for="password"></small></label>
+            <button class="button button-primary modal-submit" type="submit">Continue <svg class="icon"><use href="#i-arrow"/></svg></button>
+            <p class="form-feedback" data-form-feedback role="status" aria-live="polite"></p>
+            <button class="button button-secondary google-button" type="button" data-google-coming-soon>Continue with Google</button>
+            <p class="google-status" data-google-status role="status" aria-live="polite"></p>
+            <p class="form-disclaimer">Local preview accounts are stored on this server with hashed passwords.</p>
+          </form>
+        </section>
+        <section id="signup-panel" role="tabpanel" aria-labelledby="signup-tab" data-account-panel="signup" hidden>
+          <form class="local-form account-form" id="signup-form" novalidate>
+            <label class="field"><span>Your name</span><input name="name" autocomplete="name" required placeholder="Your name" aria-describedby="signup-name-error" /><small id="signup-name-error" class="field-error" data-error-for="name"></small></label>
+            <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required placeholder="you@example.com" aria-describedby="signup-email-error" /><small id="signup-email-error" class="field-error" data-error-for="email"></small></label>
+            <label class="field"><span>Create a password</span><input type="password" name="password" autocomplete="new-password" required minlength="8" placeholder="At least 8 characters" aria-describedby="signup-password-error" /><small id="signup-password-error" class="field-error" data-error-for="password"></small></label>
+            <button class="button button-primary modal-submit" type="submit">Create account <svg class="icon"><use href="#i-arrow"/></svg></button>
+            <p class="form-feedback" data-form-feedback role="status" aria-live="polite"></p>
+            <button class="button button-secondary google-button" type="button" data-google-coming-soon>Continue with Google</button>
+            <p class="google-status" data-google-status role="status" aria-live="polite"></p>
+            <p class="form-disclaimer">Local preview accounts are stored on this server with hashed passwords.</p>
+          </form>
+        </section>
+      </div>
+    </dialog>
+  </body>
+</html>
+
+

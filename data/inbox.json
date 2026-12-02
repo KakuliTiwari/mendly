@@ -1,0 +1,34 @@
+[
+  {
+    "id": "125ccd2b-b151-4b85-8e22-3c32bd733ebd",
+    "type": "Service request",
+    "status": "Queued",
+    "read": true,
+    "createdAt": "2026-12-02T12:43:52.296Z",
+    "name": "KAKULI 23043563020",
+    "email": "23043563020@maitreyi.du.ac.in",
+    "phone": "1234567890",
+    "service": "Carpentry",
+    "message": "wqedrftgyhujikolp;sdfghjkldfghjkl;",
+    "area": "123456789",
+    "technician": "Sample technician 04",
+    "technicianTrade": "Carpenter",
+    "demoPrice": "₹699"
+  },
+  {
+    "id": "6ca2d495-4392-46fc-8926-55b2525804ee",
+    "type": "Service request",
+    "status": "Queued",
+    "read": true,
+    "createdAt": "2026-12-02T12:43:00.256Z",
+    "name": "KAKULI 23043563020",
+    "email": "23043563020@maitreyi.du.ac.in",
+    "phone": "1234567890",
+    "service": "Carpentry",
+    "message": "as,mfhjsd hfjksdfhv klj gdfh h",
+    "area": "12345678",
+    "technician": "Sample technician 02",
+    "technicianTrade": "Carpenter",
+    "demoPrice": "₹599"
+  }
+]

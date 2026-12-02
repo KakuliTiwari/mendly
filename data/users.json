@@ -1,0 +1,20 @@
+[
+  {
+    "id": "d6f3d7d2-ee32-48cb-a0be-e33a28d21ce8",
+    "name": "Mendly owner",
+    "email": "kakulitiwari@gmail.com",
+    "role": "owner",
+    "salt": "142c15072018d250e3e2b801b5456de6",
+    "passwordHash": "8741eab0dd7433a8ae5f5d39f6ca2edc8f6c97d20e0ab8f5bcbeb46e81370e537360d25f7f27018a5023f785438bc41759f44bfa819657ed8430304c1ba93180",
+    "createdAt": "2026-12-02T12:23:36.151Z"
+  },
+  {
+    "id": "07472a6c-a675-4a7b-85a4-10d85f00e85c",
+    "name": "KAKULI 23043563020",
+    "email": "23043563020@maitreyi.du.ac.in",
+    "role": "customer",
+    "salt": "d51b5de87d0ffd7bce076d683576cac2",
+    "passwordHash": "757fcaee7b6819d6fa96870085d673dc773426f304778ac87639a6797ccbafdc3257da7a1738fe82d1ad69b83482c36b6ab4b5a9b31b1e6a546a39cff9d52ed3",
+    "createdAt": "2026-12-02T12:41:28.347Z"
+  }
+]

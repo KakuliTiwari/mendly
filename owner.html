@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="Private local inbox for Mendly enquiries." />
+    <title>Owner inbox — Mendly</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./owner.js" defer></script>
+  </head>
+  <body class="owner-page">
+    <div class="page-frame owner-shell">
+      <header class="site-header owner-header">
+        <a class="brand" href="./index.html" aria-label="Mendly home">
+          <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-house"/></svg><i></i></span>
+          <span class="brand-word">mendly<span class="brand-period">.</span></span>
+        </a>
+        <span class="owner-header-label">PRIVATE OWNER INBOX</span>
+        <a class="button button-secondary button-small" href="./index.html">Back to website</a>
+      </header>
+      <main class="owner-main">
+        <section class="owner-login-card" id="owner-login-card">
+          <p class="eyebrow eyebrow-blue">MENDLY LOCAL PREVIEW</p>
+          <h1>Owner inbox.</h1>
+          <p class="owner-lead">Review service requests, technician applications, and contact enquiries submitted through this local website.</p>
+          <form class="local-form" id="owner-login-form" novalidate>
+            <label class="field"><span>Email</span><input type="email" name="email" autocomplete="username" value="kakulitiwari@gmail.com" required aria-describedby="owner-email-error" /><small id="owner-email-error" class="field-error"></small></label>
+            <label class="field"><span>Password</span><input type="password" name="password" autocomplete="current-password" required aria-describedby="owner-password-error" /><small id="owner-password-error" class="field-error"></small></label>
+            <button class="button button-primary" type="submit">Open inbox <svg class="icon"><use href="#i-arrow"/></svg></button>
+            <p class="owner-feedback" id="owner-login-feedback" role="status" aria-live="polite"></p>
+          </form>
+          <!-- LOCAL-DEMO-CREDENTIALS -->
+        </section>
+
+        <section class="owner-dashboard" id="owner-dashboard" hidden>
+          <div class="owner-dashboard-heading">
+            <div><p class="eyebrow eyebrow-blue">PRIVATE OWNER INBOX</p><h1>New from the neighbourhood.</h1><p class="owner-lead">Every form submission appears here while this local server is running.</p></div>
+            <div class="owner-dashboard-actions"><button class="button button-secondary" type="button" id="refresh-inbox">Refresh inbox</button><button class="button button-outline" type="button" id="owner-logout">Log out</button></div>
+          </div>
+          <div class="inbox-summary"><span class="inbox-count" id="inbox-count">0</span><span><strong>Enquiries received</strong><small>Local storage on this server</small></span><span class="inbox-live"><i></i> Auto-refreshing</span></div>
+          <p class="owner-feedback" id="inbox-feedback" role="status" aria-live="polite"></p>
+          <div class="inbox-list" id="owner-inbox-list" aria-live="polite"></div>
+          <p class="owner-footnote">Notifications stay inside this local owner inbox. Email, SMS, and WhatsApp delivery are not configured.</p>
+        </section>
+      </main>
+      <footer class="owner-footer"><a href="./index.html">Mendly home</a><span>Local development inbox</span></footer>
+    </div>
+    <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-house" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol></svg>
+  </body>
+</html>
+
